@@ -1,4 +1,3 @@
 package com.aquanta.restaurant.billing.exception;
 
-public class Placeholder {
-}
+public class Placeholder {}

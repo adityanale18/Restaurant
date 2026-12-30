@@ -1,4 +1,3 @@
 package com.aquanta.restaurant.menu.repository;
 
-public class Placeholder {
-}
+public class Placeholder {}

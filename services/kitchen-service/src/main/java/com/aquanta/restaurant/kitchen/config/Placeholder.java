@@ -1,4 +1,3 @@
 package com.aquanta.restaurant.kitchen.config;
 
-public class Placeholder {
-}
+public class Placeholder {}

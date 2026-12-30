@@ -1,4 +1,3 @@
 package com.aquanta.restaurant.auth.config;
 
-public class Placeholder {
-}
+public class Placeholder {}

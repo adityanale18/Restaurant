@@ -1,4 +1,3 @@
 package com.aquanta.restaurant.menu.event;
 
-public class Placeholder {
-}
+public class Placeholder {}

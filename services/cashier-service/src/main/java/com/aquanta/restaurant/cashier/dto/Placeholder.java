@@ -1,4 +1,3 @@
 package com.aquanta.restaurant.cashier.dto;
 
-public class Placeholder {
-}
+public class Placeholder {}

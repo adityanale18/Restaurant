@@ -1,4 +1,3 @@
 package com.aquanta.restaurant.orders.repository;
 
-public class Placeholder {
-}
+public class Placeholder {}
