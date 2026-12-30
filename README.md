@@ -59,3 +59,4 @@ docker compose up --build
 
 Health URLs are available on ports 8080 through 8089, plus 8761 and 8888.
 "# restaurant-system" 
+"# Restaurant" 
