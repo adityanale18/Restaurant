@@ -1,0 +1,48 @@
+services:
+  auth-service:
+    build:
+      context: services/auth-service
+    ports:
+      - "8081:8081"
+    environment:
+      SERVER_PORT: 8081
+
+  menu-service:
+    build:
+      context: services/menu-service
+    ports:
+      - "8082:8082"
+    environment:
+      SERVER_PORT: 8082
+
+  orders-service:
+    build:
+      context: services/orders-service
+    ports:
+      - "8083:8083"
+    environment:
+      SERVER_PORT: 8083
+
+  tables-service:
+    build:
+      context: services/tables-service
+    ports:
+      - "8084:8084"
+    environment:
+      SERVER_PORT: 8084
+
+  payments-service:
+    build:
+      context: services/payments-service
+    ports:
+      - "8085:8085"
+    environment:
+      SERVER_PORT: 8085
+
+  billing-service:
+    build:
+      context: services/billing-service
+    ports:
+      - "8086:8086"
+    environment:
+      SERVER_PORT: 8086
