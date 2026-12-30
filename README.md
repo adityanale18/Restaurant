@@ -1,6 +1,6 @@
 # Restaurant services
 
-This repository contains six independently buildable Spring Boot services. The root
+This repository contains nine independently buildable Spring Boot services. The root
 Maven project aggregates them for convenience; each service has its own `pom.xml`,
 application entry point, configuration, and container image.
 
@@ -14,6 +14,9 @@ application entry point, configuration, and container image.
 | Tables | 8084 | Table inventory and seating |
 | Payments | 8085 | Payment operations |
 | Billing | 8086 | Bills and charges |
+| Kitchen | 8087 | Kitchen order preparation and status |
+| Admin | 8088 | Restaurant administration |
+| Cashier | 8089 | Checkout and cashier operations |
 
 Services are intended to expose REST APIs and own their data. This starter does not
 include domain endpoints, persistence, or service-to-service calls because the
@@ -43,4 +46,4 @@ Run all services in containers:
 docker compose up --build
 ```
 
-Health URLs are available on ports 8081 through 8086 in the order listed above.
+Health URLs are available on ports 8081 through 8089 in the order listed above.

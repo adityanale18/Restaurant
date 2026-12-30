@@ -46,3 +46,27 @@ services:
       - "8086:8086"
     environment:
       SERVER_PORT: 8086
+
+  kitchen-service:
+    build:
+      context: services/kitchen-service
+    ports:
+      - "8087:8087"
+    environment:
+      SERVER_PORT: 8087
+
+  admin-service:
+    build:
+      context: services/admin-service
+    ports:
+      - "8088:8088"
+    environment:
+      SERVER_PORT: 8088
+
+  cashier-service:
+    build:
+      context: services/cashier-service
+    ports:
+      - "8089:8089"
+    environment:
+      SERVER_PORT: 8089
