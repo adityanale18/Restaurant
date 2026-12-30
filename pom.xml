@@ -11,6 +11,9 @@
     <description>Build aggregator for independently deployable restaurant services</description>
 
     <modules>
+        <module>services/config-server</module>
+        <module>services/eureka-server</module>
+        <module>services/api-gateway</module>
         <module>services/auth-service</module>
         <module>services/menu-service</module>
         <module>services/orders-service</module>
